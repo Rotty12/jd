@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Return to the Circle - Johnny Depp</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome Back, Wanderer</h1>
+    </header>
+    <main>
+        <div class="auth-form">
+            <h2>Access the Room</h2>
+            <p>The stories are waiting for your return.</p>
+            <form id="auth-form" method="GET" action="dashboard.html">
+                <input type="text" name="username" placeholder="Your Alias" required>
+                <input type="password" name="password" placeholder="Your Key" required>
+                <button type="submit" class="btn">Re-enter the Circle</button>
+            </form>
+            <script>
+                document.getElementById('auth-form').addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    window.location.href = 'dashboard.html';
+                });
+            </script>
+            <p style="margin-top: 20px;">Lost your way? <a href="signup.html">Join for the first time</a></p>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 Johnny Depp Fan Club. All rights reserved.</p>
+    </footer>
+</body>
+</html>
